@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rutvi Savaliya — Graphic Design Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Graphic design portfolio of Rutvi Savaliya: Photoshop, CorelDRAW and Illustrator work.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="ld"><span>R</span><span>u</span><span>t</span><span>v</span><span>i</span>&nbsp;<span>S</span><span>a</span><span>v</span><span>a</span><span>l</span><span>i</span><span>y</span><span>a</span></div><div class="lb2"><i></i></div></div>
+<div class="cur" aria-hidden="true"><i></i></div>
+<div class="progress"></div>
+
+<header class="nav">
+  <a href="#cover" class="brand">R<i>.</i>S</a>
+  <nav><a href="#intro">Intro</a><a href="#about">About</a><a href="#tools">Work</a></nav>
+</header>
+
+<main id="main">
+  <section id="cover" class="show">
+    <div class="amb" style="--bg:url(assets/thumb/s00.jpg)"></div>
+    <div class="par rv" data-src="assets/full/s00.jpg" data-t="Portfolio Cover"><figure class="tilt"><div class="mask"><img src="assets/full/s00.jpg" alt="Portfolio cover — Rutvi Savaliya" fetchpriority="high"></div></figure></div>
+    <span class="meta l">Rutvi Savaliya — Graphic Designer</span>
+    <a class="meta r" href="#intro">Scroll <b>↓</b></a>
+  </section>
+
+  <section id="intro" class="show">
+    <div class="amb" style="--bg:url(assets/thumb/s01.jpg)"></div>
+    <span class="lab rv">01 / Introduction</span><span class="ghost">01</span>
+    <div class="par rv" data-src="assets/full/s01.jpg" data-t="Introduction"><figure class="tilt"><div class="mask"><img src="assets/full/s01.jpg" alt="Education, software skills and introduction — Hi, I'm Rutvi Savaliya" loading="lazy"></div></figure></div>
+  </section>
+
+  <section id="about" class="show">
+    <div class="amb" style="--bg:url(assets/thumb/s02.jpg)"></div>
+    <span class="lab rv">02 / About Me</span><span class="ghost">02</span>
+    <div class="par rv" data-src="assets/full/s02.jpg" data-t="About Me"><figure class="tilt"><div class="mask"><img src="assets/full/s02.jpg" alt="About Me — introduction, skills and photo" loading="lazy"></div></figure></div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div id="band"></div></div>
+
+  <section id="tools" class="tools">
+    <p class="kick rv">03 / The Work</p>
+    <h2 class="rv">Three tools.<br><em>Three worlds.</em></h2>
+    <ul class="rows" id="rows"></ul>
+    <p class="hint rv">Choose a software to enter its gallery</p>
+  </section>
+  <footer><span data-name></span><span>Graphic Designer</span><a href="#cover">Back to top ↑</a></footer>
+</main>
+<div class="pv" id="pv"><img alt=""></div>
+
+<div class="gal" id="gal" hidden role="dialog" aria-modal="true" aria-label="Project gallery">
+  <div class="gbar"><button class="gback" id="gback">← Back</button><span id="gcount"></span><button class="gx" id="gx">Close ✕</button></div>
+  <div class="gprog" id="gprog"></div>
+  <div class="gs" id="gs">
+    <header class="ghero"><p class="kick" id="gk"></p><h2 class="gtitle" id="gtitle"></h2><p class="gnote" id="gnote"></p><span class="gcue">Scroll ↓</span></header>
+    <div id="works"></div>
+    <button class="gnext" id="gnext"></button>
+  </div>
+</div>
+
+<div class="vw" id="vw" hidden>
+  <button class="vx" aria-label="Close">✕</button><button class="vp" aria-label="Previous">‹</button><button class="vn" aria-label="Next">›</button>
+  <figure><img id="vi" alt=""><figcaption id="vc"></figcaption></figure>
+</div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
